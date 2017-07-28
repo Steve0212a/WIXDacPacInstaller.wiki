@@ -1,0 +1,1 @@
+To use the WIX DacPac Installer, please download the current release from the Downloads tab. Inside the zip, will be the binaries for this project. The binaries are located in the zip file at Example\WIXDacPacInstallerExample\ref\v1.0.
